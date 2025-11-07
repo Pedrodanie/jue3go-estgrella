@@ -1,0 +1,28 @@
+/* css/style.css */
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, Arial, sans-serif;
+  background: radial-gradient(circle at 20% 10%, #001022 0%, #000 60%);
+  color: #dfefff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+}
+#ui-root{ width:960px; text-align:center; position:relative; }
+#topbar{ display:flex; justify-content:space-between; align-items:center; margin:10px 0; gap:10px; }
+#title{ font-weight:800; font-size:20px; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,0.6); }
+#hud{ display:flex; gap:12px; align-items:center; }
+#hud span{ background:rgba(255,255,255,0.04); padding:8px 12px; border-radius:8px; font-weight:700; min-width:110px; }
+canvas{ display:block; margin:0 auto; border-radius:10px; box-shadow: 0 12px 40px rgba(0,0,0,0.7), inset 0 0 30px rgba(0,120,255,0.03); background:#000; }
+#controls{ margin-top:12px; display:flex; gap:8px; justify-content:center; }
+#controls button{ padding:8px 14px; border-radius:8px; border:none; cursor:pointer; background:#00b3ff; color:#002; font-weight:800; }
+.panel{ position:absolute; left:16px; right:16px; top:70px; background:rgba(0,0,0,0.7); padding:12px; border-radius:8px; color:#fff; }
+.hidden{ display:none; }
+
+/* responsive */
+@media(max-width:980px){
+  #ui-root{ width:96vw; }
+  canvas{ width:100%; height:auto; }
+}

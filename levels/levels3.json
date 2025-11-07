@@ -1,0 +1,12 @@
+{
+  "title":"Núcleo de la Nébula",
+  "spawns":[
+    {"time":0.4,"type":"basic"},
+    {"time":1.0,"type":"basic"},
+    {"time":1.8,"type":"fast"},
+    {"time":2.5,"type":"basic"},
+    {"time":3.4,"type":"fast"},
+    {"time":4.2,"type":"basic"}
+  ],
+  "bossAt": 7
+}

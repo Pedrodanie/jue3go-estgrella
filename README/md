@@ -1,0 +1,21 @@
+# Galaxy Legend - Proyecto (versión básica)
+
+## Cómo ejecutar
+1. Abre la carpeta `galaxy_legend` en Sublime Text.
+2. Asegúrate de tener los archivos de imagen en `img/` y sonidos en `sounds/`.
+3. Abre `index.html` en Chrome (doble clic).
+4. Pulsa "Iniciar". Usa flechas para mover y espacio para disparar.
+
+## Estructura
+- `css/` estilos
+- `js/` lógica del juego
+- `img/` imágenes
+- `sounds/` audios
+- `levels/` niveles JSON
+- `data/` historia
+
+## Extender el juego
+- Añade nuevas oleadas en `levels/levelX.json`.
+- Crea más tipos de enemigos en `entities.js`.
+- Añade partículas y efectos en `particles.js`.
+

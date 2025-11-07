@@ -1,0 +1,11 @@
+{
+  "title":"Sector Roto",
+  "spawns":[
+    {"time":0.5,"type":"basic"},
+    {"time":1.2,"type":"basic"},
+    {"time":2.2,"type":"basic"},
+    {"time":3.0,"type":"fast"},
+    {"time":4.5,"type":"basic"},
+    {"time":6.0,"type":"basic"}
+  ]
+}

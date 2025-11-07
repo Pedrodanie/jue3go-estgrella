@@ -1,0 +1,9 @@
+{
+  "title": "La Nébula Roja",
+  "intro": "Hace siglos la Nébula Roja apareció en la frontera. Tú, comandante, lideras la nave Aegis para cerrar la anomalía.",
+  "chapters": [
+    {"id":1,"text":"Capítulo 1 — El Sector Roto: pequeñas escuadrillas enemigas atacan la colonia."},
+    {"id":2,"text":"Capítulo 2 — Ruta Estelar: enemigos rápidos y emboscadas."},
+    {"id":3,"text":"Capítulo 3 — El Núcleo: enfrenta al jefe robot que controla la Nébula."}
+  ]
+}

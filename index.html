@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GALAXY WARS — Modo Historia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="ui-root">
+    <div id="topbar">
+      <div id="title">GALAXY WARS — Modo Historia</div>
+      <div id="hud">
+        <span id="score">Puntaje: 0</span>
+        <span id="level">Nivel: 1</span>
+        <span id="lives">Vidas: 3</span>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas" width="900" height="600" aria-label="Canvas de Galaxy Wars"></canvas>
+
+    <div id="controls">
+      <button id="startBtn">Iniciar</button>
+      <button id="pauseBtn">Pausa</button>
+      <button id="muteBtn">Silenciar</button>
+    </div>
+
+    <div id="story-panel" class="panel hidden"></div>
+  </div>
+
+  <!-- Core scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/enemy.js"></script>
+  <script src="js/bullet.js"></script>
+  <script src="js/boss.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/boot.js"></script>
+</body>
+</html>
